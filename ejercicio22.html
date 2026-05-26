@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Propiedades CSS - Ejercicio 22</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    h2 {
+      margin-top: 30px;
+      color: #333;
+    }
+    .ej-border-top {
+      border-top: 4px solid blue;
+      padding: 8px;
+    }
+    .ej-border-bottom {
+      border-bottom: 4px solid red;
+      padding: 8px;
+    }
+    .ej-margin {
+      margin: 30px;
+      background-color: #d0e8ff;
+      padding: 8px;
+    }
+    .ej-padding {
+      padding: 30px;
+      background-color: #d0ffd8;
+      border: 1px solid #aaa;
+    }
+    .ej-valign img {
+      vertical-align: middle;
+    }
+    .ej-indent {
+      text-indent: 40px;
+      border: 1px solid #ccc;
+      padding: 8px;
+    }
+    .ej-wrap {
+      width: 200px;
+      text-wrap: balance;
+      background-color: #fffbe6;
+      border: 1px solid #ccc;
+      padding: 6px;
+    }
+    .ej-stroke {
+      font-size: 48px;
+      font-weight: bold;
+      color: white;
+      -webkit-text-stroke: 2px black;
+    }
+  </style>
+</head>
+<body>
+  <h1>Ejercicio 22 - Propiedades CSS</h1>
+
+  <h2>1. border-top</h2>
+  <p class="ej-border-top">Este párrafo tiene borde solo en la parte superior (4px solid blue).</p>
+
+  <h2>2. border-bottom</h2>
+  <p class="ej-border-bottom">Este párrafo tiene borde solo en la parte inferior (4px solid red).</p>
+
+  <h2>3. margin</h2>
+  <p class="ej-margin">Este párrafo tiene 30px de margen exterior en todos los lados.</p>
+
+  <h2>4. padding</h2>
+  <p class="ej-padding">Este párrafo tiene 30px de relleno interior en todos los lados.</p>
+
+  <h2>5. vertical-align</h2>
+  <p class="ej-valign">
+    Texto antes
+    <img src="https://via.placeholder.com/40x40" alt="ejemplo" width="40" height="40">
+    imagen alineada al medio con vertical-align: middle.
+  </p>
+
+  <h2>6. text-indent</h2>
+  <p class="ej-indent">Este párrafo tiene sangría de 40px en la primera línea.
+  Solo la primera línea tiene sangría, el resto del texto continúa normalmente.</p>
+
+  <h2>7. text-wrap</h2>
+  <p class="ej-wrap">Este texto usa text-wrap: balance para equilibrar las líneas
+  y mejorar la presentación visual.</p>
+
+  <h2>8. -webkit-text-stroke (text-stroke)</h2>
+  <p class="ej-stroke">Texto con contorno</p>
+</body>
+</html>
